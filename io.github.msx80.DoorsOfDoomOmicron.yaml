@@ -8,10 +8,11 @@ separate-locales: false
 sdk-extensions:
 - org.freedesktop.Sdk.Extension.openjdk21
 finish-args:
-- "--socket=x11"
-- "--device=dri"
-- "--share=ipc"
-- "--socket=pulseaudio"
+- --socket=wayland
+- --socket=fallback-x11
+- --device=dri
+- --share=ipc
+- --socket=pulseaudio
 modules:
 - name: openjdk
   buildsystem: simple
